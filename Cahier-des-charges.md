@@ -33,27 +33,27 @@ Sécurité : Le système doit garantir la sécurité des informations des client
 
 
 ## 3.	Architecture du système :
-Fichier main.py: 
+### Fichier main.py: 
 Il s'agit du fichier d'entrée du programme qui est exécuté pour démarrer l'application. Il contient le code principal qui fait appel à d'autres modules et classes pour effectuer certaines tâches. Ce fichier contient également la logique de menu de l'application.
-Fichier classes.py :
+### Fichier classes.py :
 Il s'agit du fichier de définition des classes qui contient les classes Vehicule et Parking.
-stock.json : Il s'agit probablement du fichier dans lequel les véhicules en stock sont stockés sous forme de données JSON.
-vendu.json : Il s'agit probablement du fichier dans lequel les véhicules vendus sont stockés sous forme de données JSON.
-credentials.json : Ce fichier contient probablement les identifiants et les mots de passe des utilisateurs enregistrés pour l'application.
+### stock.json : Il s'agit probablement du fichier dans lequel les véhicules en stock sont stockés sous forme de données JSON.
+### vendu.json : Il s'agit probablement du fichier dans lequel les véhicules vendus sont stockés sous forme de données JSON.
+### credentials.json : Ce fichier contient probablement les identifiants et les mots de passe des utilisateurs enregistrés pour l'application.
 
 ## 4.	Gestion de projet
-Ressources humaines :  Ce projet est proposé dans un cadre de projet de classe.
+### Ressources humaines :  Ce projet est proposé dans un cadre de projet de classe.
 Projet et Cahier des charges élaborés par Salmi Siwar.
-Échéancier : Dans ce projet, nous adopterons une méthode qui permet de travailler un projet de la Programmation Orientée Objets, afin d'améliorer notre efficacité et la qualité des résultats obtenus.
+### Échéancier : Dans ce projet, nous adopterons une méthode qui permet de travailler un projet de la Programmation Orientée Objets, afin d'améliorer notre efficacité et la qualité des résultats obtenus.
 
-•	Classe Vehicule (3jours): Codage de cette classe qui contient :
+•	**Classe Vehicule (3jours):** Codage de cette classe qui contient :
 -	les attributs (type_vehicule,marque, modele, numero_chassis,prix, promotion_appliquee) 
 
-•	Classe Parking (7jours) : Codage de cette classe qui comporte :
+•	**Classe Parking (7jours) :** Codage de cette classe qui comporte :
 -	les attributs (voitures, motos) 
 -	les méthodes (vendre_vehicule(), ajouter_vehicule(), supprimer_vehicule(), afficher_stock(), chercher_vehicule_par_chassis(), modifier_vehicule(), afficher_vehicule(), enregistrer_vehicules_json(), importer_vehicules_json(), appliquer_promotion())
 
-•	credentials.json (1 jour) : Choix des logins et mot de passes pour l’accès du patron et des simples employés vu qu’ils n’ont pas les même droits. 
+•	**credentials.json (1 jour) :** Choix des logins et mot de passes pour l’accès du patron et des simples employés vu qu’ils n’ont pas les même droits. 
 
 
 
