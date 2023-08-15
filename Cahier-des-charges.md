@@ -1,4 +1,4 @@
-# Cahier des charges
+
 ## 1.	Introduction : 
 Objectif du projet : L'objectif principal de ce projet est de développer un système de gestion pour une entreprise de location de voitures et motos. Ce système doit permettre aux employés et au patron de gérer efficacement le stock de véhicules, y compris les détails des réservations. Il devrait également permettre au patron de gérer différents aspects tels que l'ajout ou la suppression de véhicules, l'enregistrement des locations et des ventes, et l'ajout de promotions.
 Contexte du projet : L'entreprise est une petite entreprise de location de voitures et motos. Elle possède 30 places de parking pour les voitures et 20 places pour les motos. Actuellement, la gestion du stock de véhicules et des détails des réservations se fait manuellement, ce qui est inefficace et sujet à des erreurs. En outre, le patron souhaite avoir plus de contrôle sur les activités de l'entreprise, notamment la possibilité d'ajouter ou de supprimer des véhicules, d'enregistrer les locations et les ventes, et d'ajouter des promotions.
