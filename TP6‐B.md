@@ -36,7 +36,7 @@ print(lapin)
 ![image](https://github.com/siwar142001/Dev2/assets/72788299/0128b197-60db-4db6-ba06-85db912cda91)
 
 
-![image](https://github.com/siwar142001/Dev2/assets/72788299/a2c936ba-f1a3-4dda-9a92-58efcccd7e2a)
+![image](https://github.com/siwar142001/Dev2/assets/72788299/ba876168-7c3e-45b7-bbe9-22c897625249)
 
 
 
