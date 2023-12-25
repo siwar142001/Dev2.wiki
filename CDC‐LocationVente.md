@@ -23,7 +23,7 @@ L'inventaire est actuellement suivi sur papier, ce qui entraîne des erreurs pot
 Dans l'ensemble, le système actuel est inefficace et a un impact négatif sur les opérations de l'entreprise, sa productivité et son service client.
 Pour résoudre ce problème, l'entreprise a besoin d'un système de gestion automatisé. Cela permettrait un suivi plus précis et plus efficace de l'inventaire, une gestion simplifiée des réservations et des ventes, et la possibilité pour le patron d'ajouter et de suivre les promotions. De plus, un système automatisé réduirait la charge de travail manuelle pour les employés, améliorant ainsi leur productivité.
 
-Sources de données : Les véhicules sont enregistrés par cette application un par un et le tout est enregistré dans un fichier JSON pour sa réutilisabilité.
+
 
 ## Gestion du Stock :
 
