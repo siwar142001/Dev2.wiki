@@ -24,7 +24,7 @@ L'objectif principal de ce projet est de développer un système de gestion pour
 ### Cible/Utilisateurs :
 Les personnes qui utiliseront cette application seront notre client Monsieur Aire et ses employés de la concession.
 
-## 2.	Demandes fonctionnelles 👍 
+## 2.	Demandes fonctionnelles :
 
 1. En tant qu'employé, je veux pouvoir consulter le stock actuel de voitures et motos avec leurs détails, tels que le type, le numéro de châssis, la marque, le modèle, la couleur, le nombre de portes, le kilométrage, le carburant, le prix en euro, et le statut de location ou de vente, afin de faciliter la gestion des réservations et de l'inventaire.
 
