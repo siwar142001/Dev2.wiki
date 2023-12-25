@@ -1,7 +1,17 @@
 # Cahier des charges
 ## 1.	Introduction : 
+
 ### Contexte du projet :
  L'entreprise est une petite entreprise de location de voitures et motos. Elle possède 30 places de parking pour les voitures et 20 places pour les motos. Actuellement, la gestion du stock de véhicules et des détails des réservations se fait manuellement, ce qui est inefficace et sujet à des erreurs. En outre, le patron souhaite avoir plus de contrôle sur les activités de l'entreprise, notamment la possibilité d'ajouter ou de supprimer des véhicules, d'enregistrer les locations et les ventes, et d'ajouter des promotions.
+
+### Description du problème : 
+
+L'entreprise de location de voitures et de motos souffre d'une gestion manuelle inefficace de son inventaire et de ses réservations. Le processus actuel est lourd, sujet à des erreurs et prend beaucoup de temps. Cela entraîne également des difficultés pour le patron à superviser les opérations de l'entreprise, notamment la mise à jour de l'inventaire, le suivi des locations et des ventes, et l'ajout de promotions.
+L'inventaire est actuellement suivi sur papier, ce qui entraîne des erreurs potentielles dans le recensement des véhicules disponibles. De plus, le suivi des réservations de clients et des transactions de ventes est également manuel, ce qui rend difficile la vérification de la disponibilité et la coordination des réservations. Enfin, il n'y a pas de moyen systématique d'ajouter ou de suivre les promotions en cours, ce qui rend difficile l'offre de ces avantages aux clients.
+
+Dans l'ensemble, le système actuel est inefficace et a un impact négatif sur les opérations de l'entreprise, sa productivité et son service client.
+Pour résoudre ce problème, l'entreprise a besoin d'un système de gestion automatisé. Cela permettrait un suivi plus précis et plus efficace de l'inventaire, une gestion simplifiée des réservations et des ventes, et la possibilité pour le patron d'ajouter et de suivre les promotions. De plus, un système automatisé réduirait la charge de travail manuelle pour les employés, améliorant ainsi leur productivité.
+
 
 ### Objectif du projet : 
 L'objectif principal de ce projet est de développer un système de gestion pour une entreprise de location de voitures et motos. Ce système doit permettre aux employés et au patron de gérer efficacement le stock de véhicules, y compris les détails des réservations. Il devrait également permettre au patron de gérer différents aspects tels que l'ajout ou la suppression de véhicules, l'enregistrement des locations et des ventes, et l'ajout de promotions.
@@ -14,45 +24,27 @@ L'objectif principal de ce projet est de développer un système de gestion pour
 ### Cible/Utilisateurs :
 Les personnes qui utiliseront cette application seront notre client Monsieur Aire et ses employés de la concession.
 
-## 2.	Demandes fonctionnelles :
+## 2.	Demandes fonctionnelles 👍 
 
-### Description du problème : 
-L'entreprise de location de voitures et de motos souffre d'une gestion manuelle inefficace de son inventaire et de ses réservations. Le processus actuel est lourd, sujet à des erreurs et prend beaucoup de temps. Cela entraîne également des difficultés pour le patron à superviser les opérations de l'entreprise, notamment la mise à jour de l'inventaire, le suivi des locations et des ventes, et l'ajout de promotions.
-L'inventaire est actuellement suivi sur papier, ce qui entraîne des erreurs potentielles dans le recensement des véhicules disponibles. De plus, le suivi des réservations de clients et des transactions de ventes est également manuel, ce qui rend difficile la vérification de la disponibilité et la coordination des réservations. Enfin, il n'y a pas de moyen systématique d'ajouter ou de suivre les promotions en cours, ce qui rend difficile l'offre de ces avantages aux clients.
+1. En tant qu'employé, je veux pouvoir consulter le stock actuel de voitures et motos avec leurs détails, tels que le type, le numéro de châssis, la marque, le modèle, la couleur, le nombre de portes, le kilométrage, le carburant, le prix en euro, et le statut de location ou de vente, afin de faciliter la gestion des réservations et de l'inventaire.
 
-Dans l'ensemble, le système actuel est inefficace et a un impact négatif sur les opérations de l'entreprise, sa productivité et son service client.
-Pour résoudre ce problème, l'entreprise a besoin d'un système de gestion automatisé. Cela permettrait un suivi plus précis et plus efficace de l'inventaire, une gestion simplifiée des réservations et des ventes, et la possibilité pour le patron d'ajouter et de suivre les promotions. De plus, un système automatisé réduirait la charge de travail manuelle pour les employés, améliorant ainsi leur productivité.
+2. En tant que patron, je veux avoir la possibilité d'ajouter un nouveau véhicule en spécifiant ses caractéristiques, comme le type, le numéro de châssis, la marque, le modèle, la couleur, le nombre de portes, le kilométrage, le carburant, le prix en euro, et le statut de location ou de vente, pour maintenir un inventaire complet et actualisé.
 
+3. En tant que patron, je veux être en mesure de supprimer un véhicule du stock afin de retirer les véhicules obsolètes ou non disponibles, garantissant ainsi un inventaire précis et à jour.
 
+4. En tant que patron, je veux avoir la capacité de modifier les détails d'un véhicule existant, comme le type, le numéro de châssis, la marque, le modèle, la couleur, le nombre de portes, le kilométrage, le carburant, le prix en euro, et le statut de location ou de vente, pour ajuster les informations en fonction des changements.
 
-## Gestion du Stock :
+5. En tant que patron, je veux pouvoir ajouter des promotions spécifiques à la marque et au modèle des voitures, telles que des réductions de prix ou des offres spéciales, afin d'attirer les clients et d'améliorer les performances commerciales.
 
-Les employés auront la possibilité de consulter le stock actuel de voitures et motos, y compris les détails tels que le type, le numéro de châssis, la marque, le modèle, la couleur, le nombre de portes, le kilométrage, le carburant, le prix en euro, et le statut de location ou de vente.
-Le patron pourra effectuer les opérations suivantes :
+6. En tant que patron, je souhaite pouvoir consulter et modifier les promotions existantes pour les adapter aux besoins changeants de l'entreprise et maximiser leur efficacité.
 
-•	Ajouter un nouveau véhicule en spécifiant ses caractéristiques.
+7. En tant que patron, je veux être en mesure d'enregistrer les locations de véhicules en spécifiant les détails du client, la durée de la location et d'autres informations pertinentes, afin de gérer efficacement les transactions de location.
 
-•	Supprimer un véhicule du stock.
+8. En tant que patron, je souhaite pouvoir enregistrer les ventes de véhicules en spécifiant les détails du client et le montant de la vente, pour suivre les transactions de vente et maintenir des registres financiers précis.
 
-•	Modifier les détails d'un véhicule existant.
+9. En tant qu'employé ou patron, je veux être en mesure de générer des rapports sur le stock actuel, les locations, les ventes et l'efficacité des promotions, afin de prendre des décisions éclairées sur la gestion de l'entreprise.
 
-
-## Gestion des promotions : 
-
-Le patron pourra ajouter des promotions, spécifiques à la marque et au modèle des voitures. Cela pourrait inclure des réductions de prix, des offres spéciales, etc.
-
-## Gestion des Transactions :
-
-Le patron aura la possibilité d'enregistrer les locations de véhicules, y compris les détails du client et la durée de location.
-Le patron pourra également enregistrer les ventes de véhicules, en spécifiant les détails du client et le montant de la vente.
-
-## Rapports : 
-
-Les employés et le patron auront la possibilité de générer des rapports sur le stock actuel, les locations, les ventes et l'efficacité des promotions.
-
-## Sécurité et Gestion de l'Accès : 
-
-L'accès à la plateforme sera différencié entre les employés et le patron. Les employés auront un accès en lecture seule, leur permettant de consulter le stock actuel sans la possibilité de modification. Le patron, en revanche, aura un accès complet, lui permettant de réaliser toutes les opérations nécessaires.
+10. En tant que patron, je veux garantir que l'accès à la plateforme est sécurisé, avec un accès en lecture seule pour les employés et un accès complet pour moi-même, afin de protéger les informations sensibles et d'assurer une utilisation appropriée du système.
 
 ## 3.	Contraintes du Projet :
 
