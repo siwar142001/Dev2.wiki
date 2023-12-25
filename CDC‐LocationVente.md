@@ -87,3 +87,7 @@ Mois 2 :
 
 •	Fin : Clôture du projet
 
+## MVP : 
+
+Le MVP (Minimum Viable Product) pour notre projet de gestion de location de voitures et motos se concentrera sur la mise en place d'une plateforme automatisée fondamentale. Cette première version fournira au patron la capacité d'ajouter, consulter et supprimer des véhicules, Les employés auront un accès en lecture seule pour consulter le stock. Le MVP assurera également la sécurité des données avec des mécanismes d'authentification. Cette approche itérative permettra un déploiement rapide tout en satisfaisant les besoins de base de gestion, offrant ainsi une base solide pour les développements futurs.
+
