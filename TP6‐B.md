@@ -1,7 +1,6 @@
 
 
-![image](https://github.com/siwar142001/Dev2/assets/72788299/ba876168-7c3e-45b7-bbe9-22c897625249)
-
+![image](https://github.com/siwar142001/Dev2/assets/72788299/bf0ec7a0-de21-442c-a5fb-a50e2233e75c)
 
 
 # 2. Classe
