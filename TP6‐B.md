@@ -7,13 +7,13 @@
 
 
 
-![image](https://github.com/siwar142001/Dev2/assets/72788299/093fc81a-28f4-4a90-bc31-c384a7b6164f)
+![image](https://github.com/siwar142001/Dev2/assets/72788299/e3772ad9-1142-4ba9-aa52-08df9b72efd3)
 
 
 
 # 3. Email
 
-![image](https://github.com/siwar142001/Dev2/assets/72788299/65af80dd-c5b2-4c95-9aad-055055fa6d8d)
+![image](https://github.com/siwar142001/Dev2/assets/72788299/f1155e42-98d7-43db-be5c-ffa3de34f527)
 
 
 
